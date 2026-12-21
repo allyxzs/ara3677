@@ -1,0 +1,33 @@
+{
+ "n": 3677,
+ "name": "Cycling Routes Bearing & Waypoint Calculator",
+ "function": "works bearings for bike routes from your own north/east offsets: distance, true and magnetic bearing, pace count",
+ "palette": "#34d399",
+ "layout": "ledger",
+ "port": 36770,
+ "defaults": [
+  44.0,
+  33.0,
+  14.0,
+  0.75
+ ],
+ "result": [
+  55.0,
+  36.87,
+  22.87,
+  73333.33
+ ],
+ "inputs": [
+  "North offset (km)",
+  "East offset (km)",
+  "Magnetic declination (deg, east +)",
+  "Pace length (m)"
+ ],
+ "outputs": [
+  "Straight-line distance (km)",
+  "True bearing (deg)",
+  "Magnetic bearing (deg)",
+  "Paces to walk it"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"34\" cy=\"84\" r=\"20\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\"/><circle cx=\"88\" cy=\"84\" r=\"20\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"7\"/><path d=\"M34 84 L56 48 H84 M56 48 L88 84 M56 48 L50 84\" fill=\"none\" stroke=\"#34d399\" stroke-width=\"6\"/></svg>"
+}
